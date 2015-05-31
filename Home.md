@@ -7,7 +7,7 @@ Here is our TODO list:
 * Update About Our Robot for Tote-o Stackins
 * Write a Latest News entry
 * Remove CHS logo from Our Sponsors logo page (Our_sponsors.php)
-* Update Presentation (presentation.php)
+* Remove Presentation (presentation.php)
 
 On Going edits:
 * Upcoming events (home_content.php)
